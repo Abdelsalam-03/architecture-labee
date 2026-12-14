@@ -1,0 +1,20 @@
+### Price lookup
+GET http://localhost:8081/menu/price?item=pizza
+
+### Create an order
+POST http://localhost:8082/orders
+Content-Type: application/json
+
+{"customer":"Ahmed","item":"pizza"}
+
+### Unknown item
+POST http://localhost:8082/orders
+Content-Type: application/json
+
+{"customer":"Ahmed","item":"sushi"}
+
+### Invalid customer
+POST http://localhost:8082/orders
+Content-Type: application/json
+
+{"customer":"","item":"burger"}
